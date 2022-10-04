@@ -4,7 +4,7 @@ This project is built with
 
 ## Topics
 * Functionalities & Scope
-* Tetris Terminology: Block, Piece and Playfield:  [see details](https://github.com/DerekJi/ngtetris/wiki/Tetris-Terminology:-Block,-Piece-and-Playfield)
+* [Tetris Terminology: Block, Piece and Playfield](https://github.com/DerekJi/ngtetris/wiki/Tetris-Terminology:-Block,-Piece-and-Playfield)
 * Piece Shapes: T/Z/S/L/J/O/I
 * Piece Directions:
 * Rotate
