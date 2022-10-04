@@ -19,7 +19,7 @@ This project is built with
 * BDD Stories
 * Unit Testing:
 * Integration Test:
-* DevOps:
+* [DevOps](https://github.com/DerekJi/ngtetris/wiki/DevOps)
 
 ## References
 * [React Tetris](https://chvin.github.io/react-tetris/?lan=en)
