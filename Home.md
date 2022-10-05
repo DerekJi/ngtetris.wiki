@@ -19,6 +19,7 @@ This project is built with
 * BDD Stories
 * Unit Testing:
 * Integration Test:
+* [Code Coverage Report](https://github.com/DerekJi/ngtetris/wiki/Code-Coverage-Report)
 * [DevOps](https://github.com/DerekJi/ngtetris/wiki/DevOps)
 
 ## References
