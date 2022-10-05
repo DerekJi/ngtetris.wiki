@@ -1,6 +1,14 @@
 > Install the chrome extension [Markdown Diagrams](https://chrome.google.com/webstore/detail/markdown-diagrams/pmoglnmodacnbbofbgcagndelmgaclel/related?hl=en) to view the `plantuml` diagrams below.
 
 ## Finite State Machine
+After powered on, the Tetris has 5 states
+* NOT_STARTED: play the animations, and then send `SET_READY` event
+* READY: show the screen of READY, waiting for START event
+* STARTED: game started.
+* PAUSED: game paused. 
+* COMPLETED: game over. It plays the animations, and then sends `RESET` event to transit to `NOT_STARTED` state
+
+
 ```plantuml
 @startuml
 
