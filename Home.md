@@ -3,7 +3,7 @@ This project is built with
 * NgRX for State Management
 
 ## Topics
-* Functionalities & Scope
+* [Functionalities & Scope](https://github.com/DerekJi/ngtetris/wiki/Functionalities-&-Scope)
 * [Tetris Terminology: Block, Piece and Playfield](https://github.com/DerekJi/ngtetris/wiki/Tetris-Terminology:-Block,-Piece-and-Playfield)
 * Piece Shapes: T/Z/S/L/J/O/I
 * Piece Directions:
