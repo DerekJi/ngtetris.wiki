@@ -23,4 +23,5 @@ This project is built with
 * [DevOps](https://github.com/DerekJi/ngtetris/wiki/DevOps)
 
 ## References
+* [Typescript Tetris](https://derekji.github.io/ts-tetris/)
 * [React Tetris](https://chvin.github.io/react-tetris/?lan=en)
