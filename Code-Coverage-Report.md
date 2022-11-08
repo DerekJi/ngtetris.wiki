@@ -6,7 +6,7 @@ Run the command `ng test --browsers=ChromeHeadless --watch=false --code-coverage
 
 ## Support `lcov`
 
-The default formats of coverage report are HTML or text-summary, which is defined in `karma.config.js`. 
+The default formats of coverage report are HTML or text-summary, which is defined in `karma.conf.js`. 
 
 ```javascript
     coverageReporter: {
